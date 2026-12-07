@@ -91,4 +91,4 @@ Planned capabilities include:
 
 The following diagram illustrates the Hyper-V host, virtual network, guest systems, domain controller relationship, and backup storage.
 
-![Project Enterprise Architecture](../../diagrams/architecture.mmd)
+[View architecture diagram (Mermaid source)](../../diagrams/architecture.mmd)
