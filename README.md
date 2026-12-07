@@ -1,4 +1,4 @@
-﻿# Project Enterprise — HomeLab
+# Project Enterprise — HomeLab
 
 ## Overview
 
@@ -40,7 +40,7 @@ free/open-source technologies.
 
 ## Project Status
 
-Phase 1: Foundation and Documentation
+Phase 1: Foundation and Documentation - Complete
 
 ## Disclaimer
 
