@@ -1,0 +1,22 @@
+flowchart TB
+    HOST["Hyper-V Host<br/>Windows 11 Pro 26H2"]
+
+    subgraph LABNET["LabNet � Internal Virtual Switch"]
+        DC01["DC01<br/>AD DS / DNS<br/>192.0.2.10"]
+        DC02["DC02<br/>AD DS / DNS<br/>192.0.2.11"]
+        WS01["WS01<br/>Windows 11<br/>192.0.2.104"]
+        WS02["WS02<br/>Windows 11<br/>192.0.2.100"]
+        LNX01["LNX01<br/>Ubuntu<br/>IP pending"]
+    end
+
+    NAS[("Buffalo NAS<br/>VM Export Backups")]
+
+    HOST --- LABNET
+    HOST --> DC01
+    HOST --> DC02
+    HOST --> WS01
+    HOST --> WS02
+    HOST --> LNX01
+    HOST --> NAS
+
+    DC01 <-->|"AD Replication"| DC02

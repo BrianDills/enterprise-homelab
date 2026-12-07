@@ -1,0 +1,35 @@
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# PowerShell
+*.log
+transcript*.txt
+
+# Secrets and credentials
+*.key
+*.pem
+*.pfx
+*.p12
+*.kdbx
+.env
+.env.*
+!*.env.example
+secrets/
+vault-password*
+
+# Ansible
+*.retry
+automation/ansible/.vault_pass
+
+# Terraform / OpenTofu
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Editors
+.vscode/
+.idea/
