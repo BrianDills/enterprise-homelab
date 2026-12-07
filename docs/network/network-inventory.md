@@ -24,7 +24,7 @@
 | DC02 | Domain Controller | 192.0.2.11 |
 | WS02 | Windows Workstation | 192.0.2.100 |
 | WS01 | Windows Workstation | 192.0.2.104 |
-| LNX01 | Linux Server | Pending |
+| LNX01 | Linux Server | 192.0.2.101 |
 
 ## Notes
 
