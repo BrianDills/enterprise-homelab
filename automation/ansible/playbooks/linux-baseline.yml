@@ -1,0 +1,13 @@
+---
+- name: Configure and validate Linux servers
+  hosts: linux
+  gather_facts: true
+
+  tasks:
+    - name: Display hostname
+      ansible.builtin.debug:
+        msg: 'Managed host: {{ ansible_facts.hostname }}'
+
+    - name: Display operating system
+      ansible.builtin.debug:
+        msg: '{{ ansible_facts.distribution }} {{ ansible_facts.distribution_version }}'
